@@ -1,1 +1,1 @@
-Welcome to the gazpachosurvey wiki!
+Welcome to the gazpachoquest wiki!
