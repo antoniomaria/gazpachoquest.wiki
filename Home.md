@@ -9,3 +9,4 @@ References:
 HMAC Authentication resources
 * [Rest HMAC Authentication](http://restcookbook.com/Basics/loggingin/)
 * [Don't hash secrets](http://benlog.com/2008/06/19/dont-hash-secrets/)
+* http://blog.conviso.com.br/2014/01/worst-and-best-practices-for-secure-password-storage.html
