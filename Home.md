@@ -5,3 +5,7 @@ References:
 * http://antoniogoncalves.org/2011/09/25/injection-with-cdi-part-iii/
 * http://www.javacodegeeks.com/2012/06/java-jaas-form-based-authentication.html
 * [Responsive login form](http://w3lessons.info/2013/10/17/responsive-login-form-with-css/)
+
+HMAC Authentication resources
+* [Rest HMAC Authentication](http://restcookbook.com/Basics/loggingin/)
+* [Don't hash secrets](http://benlog.com/2008/06/19/dont-hash-secrets/)
