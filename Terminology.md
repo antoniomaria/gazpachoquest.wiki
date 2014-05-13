@@ -1,3 +1,1 @@
-# Terminology
-
 ## Questionnair Definition
