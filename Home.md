@@ -13,3 +13,5 @@ HMAC Authentication resources
 * http://blog.conviso.com.br/2014/01/worst-and-best-practices-for-secure-password-storage.html
 
 * https://weblogs.java.net/blog/jjviana/archive/2010/05/18/applicaction-configuration-java-ee-6-using-cdi-simple-example
+
+* http://www.pateldenish.com/2013/05/inserting-json-data-into-postgres-using-jdbc-driver.html
