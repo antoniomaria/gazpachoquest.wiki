@@ -15,3 +15,4 @@ HMAC Authentication resources
 * https://weblogs.java.net/blog/jjviana/archive/2010/05/18/applicaction-configuration-java-ee-6-using-cdi-simple-example
 
 * http://www.pateldenish.com/2013/05/inserting-json-data-into-postgres-using-jdbc-driver.html
+* http://blog.interlinked.org/tutorials/postgresql.html
