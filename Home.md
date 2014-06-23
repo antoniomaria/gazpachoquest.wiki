@@ -1,6 +1,7 @@
 Welcome to the gazpachoquest wiki!
 
 References:
+* http://java-persistence-performance.blogspot.fi/2010/08/batch-fetching-optimizing-object-graph.html
 * [Using-jackson-2-with-jersey](http://metabroadcast.com/blog/using-jackson-2-with-jersey)
 * http://antoniogoncalves.org/2011/09/25/injection-with-cdi-part-iii/
 * http://www.javacodegeeks.com/2013/04/java-ee-cdi-producer-methods-tutorial.html
