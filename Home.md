@@ -18,5 +18,6 @@ HMAC Authentication resources
 * http://www.pateldenish.com/2013/05/inserting-json-data-into-postgres-using-jdbc-driver.html
 * http://blog.interlinked.org/tutorials/postgresql.html
 * http://clarkdave.net/2013/06/what-can-you-do-with-postgresql-and-json/
+* [Hierarchy users](https://groups.google.com/forum/#!search/pascaljr/microsoft.public.sqlserver.programming/knQ5WXIDfeo/E0vfeC2kbTsJ)
 
 * Survey example: http://www.employeesurveys.com/common/onlineempsurveydemo.htm
