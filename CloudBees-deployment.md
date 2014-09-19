@@ -7,6 +7,6 @@
 
 # Undeployment
 
-`bees app:delete gazpachoquest.rest`
-
-`bees db:delete gazpachoquest`
+    bees db:delete gazpachoquest
+    bees app:delete gazpachoquest.rest
+    
