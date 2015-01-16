@@ -1,2 +1,2 @@
 ###### Documentation
-* [[Application-Diagrams|Application-Diagrams]]
+* [[Application Diagrams|Application-Diagrams]]
