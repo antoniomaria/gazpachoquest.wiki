@@ -1,2 +1,4 @@
 ###### Documentation
-* [[Application Diagrams|Application-Diagrams]]
+* [[Developers]]
+  * [[Application Diagrams|Application-Diagrams]]
+  * [[Project Detailed layout|Project-Detailed-Layout]]
