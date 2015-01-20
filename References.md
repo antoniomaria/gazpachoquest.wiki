@@ -22,3 +22,6 @@
 * http://blog.interlinked.org/tutorials/postgresql.html
 * http://clarkdave.net/2013/06/what-can-you-do-with-postgresql-and-json/
 * [hierarchical-data-database](http://www.sitepoint.com/hierarchical-data-database/)
+
+## Miscelanea
+* [OSGi and karaf](http://www.hascode.com/2012/04/wiring-made-easy-using-osgi-blueprint-and-apache-karaf/)
