@@ -25,3 +25,4 @@
 
 ## Miscelanea
 * [OSGi and karaf](http://www.hascode.com/2012/04/wiring-made-easy-using-osgi-blueprint-and-apache-karaf/)
+* [Osgi karaf and blueprint](http://www.anova.be/files/OSGi%20with%20Apache%20Felix%20Karaf.pdf)
