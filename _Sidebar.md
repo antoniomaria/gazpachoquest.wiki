@@ -1,5 +1,5 @@
 ###### Documentation
 * [[Developers]]
   * [[Components Diagrams|Components-Diagrams]]
-  * [[Application Diagrams|Application-Diagrams]]
+  * [[Class Diagrams|Class-Diagrams]]
   * [[Project Detailed layout|Project-Detailed-Layout]]
