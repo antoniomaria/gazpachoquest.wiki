@@ -1,4 +1,4 @@
-# Application diagrams #
+# Class Diagrams #
 
 ## Overview Domain layer Class diagram ##
 
