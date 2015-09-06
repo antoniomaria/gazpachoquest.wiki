@@ -15,10 +15,13 @@ cd gazpachoquest
 Ensure JAVA_HOME environment variable is set and points to your JDK installation and M2_HOME environment variable is set and points to your Maven installation.
 
 # Build the application #
+
 `
 mvn -pl tomee-assembly -am install
 `
+
 After this step gazpachoquest-rest-web.war will be generated under directory:
+
 `
 $HOME/git/gazpachoquest/rest/rest-web/target
 `
