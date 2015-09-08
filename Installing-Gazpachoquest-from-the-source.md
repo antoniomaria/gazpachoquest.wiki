@@ -62,32 +62,29 @@ cp default/config.properties myhostname
 
 Configure the *config.properties* according to your preferred configuration:
 
-`
 
-# Supported engines: postgres / mysql /hsql
-db.engine.name=hsql
+    # Supported engines: postgres / mysql /hsql
+    db.engine.name=hsql
 
-# Supported options: standalone / container
-dbpool.managedBy=standalone
+    # Supported options: standalone / container
+    dbpool.managedBy=standalone
 
-# Default JNDI resource if dbpool is managed by container
-# jndi.name=jdbc/gazpachoquest
+    # Default JNDI resource if dbpool is managed by container
+    # jndi.name=jdbc/gazpachoquest
 
-http.schema=http
-http.port=80
-http.host.alias=localhost
+    http.schema=http
+    http.port=80
+    http.host.alias=localhost
 
 
-# Uncomment to override settings
+    # Uncomment to override settings
 
-# jdbc.driver.class=org.postgresql.Driver
-# jdbc.url=jdbc:postgresql://localhost:5432/gazpachoquest
-# jdbc.username=postgres
-# jdbc.password=admin
+    # jdbc.driver.class=org.postgresql.Driver
+    # jdbc.url=jdbc:postgresql://localhost:5432/gazpachoquest
+    # jdbc.username=postgres
+    # jdbc.password=admin
 
-# jdbc.driver.class=com.mysql.jdbc.Driver
-# jdbc.url=jdbc:mysql://localhost:3306/gazpachoquest
-# jdbc.username=root
-# jdbc.password=admin
-
-`
+    # jdbc.driver.class=com.mysql.jdbc.Driver
+    # jdbc.url=jdbc:mysql://localhost:3306/gazpachoquest
+    # jdbc.username=root
+    # jdbc.password=admin
