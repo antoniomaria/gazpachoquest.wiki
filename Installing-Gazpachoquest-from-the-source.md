@@ -51,13 +51,10 @@ Configuration resolution is based on localhost name according to *InetAddress.ge
 
 Take a copy of the default configuration file on a subfolder named as hostname:
 
-`
-cp $HOME/git/gazpachoquest/rest/rest-web/src/main/webapp/WEB-INF/config
 
-mkdir myhostname
-
-cp default/config.properties myhostname
-`
+    cp $HOME/git/gazpachoquest/rest/rest-web/src/main/webapp/WEB-INF/config
+    mkdir myhostname
+    cp default/config.properties myhostname
 
 Configure the *config.properties* according to your preferred configuration:
 
