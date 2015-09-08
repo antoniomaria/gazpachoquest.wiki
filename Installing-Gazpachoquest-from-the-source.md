@@ -53,7 +53,9 @@ Take a copy of the default configuration file on a subfolder named as hostname:
 
 `
 cp $HOME/git/gazpachoquest/rest/rest-web/src/main/webapp/WEB-INF/config
+
 mkdir myhostname
+
 cp default/config.properties myhostname
 `
 
